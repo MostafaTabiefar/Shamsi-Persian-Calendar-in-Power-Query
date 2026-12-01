@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Shamsi Calendar for Power Query</title>
+  <desc id="d">Persian (Jalali) date table for Power BI and Excel built with Power Query M. Shows the fa-IR conversion of 2026-03-21 to 1405/01/01 and the Farvardin 1405 month grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#dots)"/>
+  <text x="72" y="92" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#F2C811">POWER QUERY M · POWER BI · EXCEL</text>
+  <text x="70" y="158" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#FFFFFF">Shamsi Calendar</text>
+  <text x="72" y="202" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="25" fill="#CBD5E1">Persian / Jalali date table in one M script</text>
+  <text x="72" y="242" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="24" fill="#E2E8F0">جدول تاریخ شمسی برای پاور بی‌آی و اکسل</text>
+  <rect x="72" y="270" width="640" height="84" rx="14" fill="#0B1220" stroke="#334155"/>
+  <text x="96" y="304" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="18" fill="#E2E8F0"><tspan fill="#93C5FD">Date.ToText</tspan>([Date], <tspan fill="#86EFAC">"yyyy/MM/dd"</tspan>, <tspan fill="#86EFAC">"fa-IR"</tspan>)</text>
+  <text x="96" y="336" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="18" fill="#94A3B8">2026-03-21  →  <tspan fill="#F2C811" font-weight="700">1405/01/01</tspan></text>
+  <g>
+  <rect x="816" y="40" width="392" height="320" rx="18" fill="#FFFFFF"/>
+  <path d="M816 58 a18 18 0 0 1 18 -18 h356 a18 18 0 0 1 18 18 v38 h-392 z" fill="#F2C811"/>
+  <text x="1012.0" y="78" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111827">فروردین ۱۴۰۵</text>
+  <text x="1162.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">ش</text>
+  <text x="1112.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">ی</text>
+  <text x="1062.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">د</text>
+  <text x="1012.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">س</text>
+  <text x="962.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">چ</text>
+  <text x="912.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6B7280">پ</text>
+  <text x="862.0" y="126" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#DC2626">ج</text>
+  <circle cx="1162.0" cy="158" r="17" fill="#F2C811"/>
+  <text x="1162.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">۱</text>
+  <text x="1112.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲</text>
+  <text x="1062.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۳</text>
+  <text x="1012.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۴</text>
+  <text x="962.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۵</text>
+  <text x="912.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۶</text>
+  <text x="862.0" y="164" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#DC2626">۷</text>
+  <text x="1162.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۸</text>
+  <text x="1112.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۹</text>
+  <text x="1062.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۰</text>
+  <text x="1012.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۱</text>
+  <text x="962.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۲</text>
+  <text x="912.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۳</text>
+  <text x="862.0" y="204" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#DC2626">۱۴</text>
+  <text x="1162.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۵</text>
+  <text x="1112.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۶</text>
+  <text x="1062.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۷</text>
+  <text x="1012.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۸</text>
+  <text x="962.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۱۹</text>
+  <text x="912.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۰</text>
+  <text x="862.0" y="244" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#DC2626">۲۱</text>
+  <text x="1162.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۲</text>
+  <text x="1112.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۳</text>
+  <text x="1062.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۴</text>
+  <text x="1012.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۵</text>
+  <text x="962.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۶</text>
+  <text x="912.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۷</text>
+  <text x="862.0" y="284" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#DC2626">۲۸</text>
+  <text x="1162.0" y="324" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۲۹</text>
+  <text x="1112.0" y="324" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۳۰</text>
+  <text x="1062.0" y="324" text-anchor="middle" font-family="'Segoe UI', Vazirmatn, Tahoma, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#1F2937">۳۱</text>
+  </g>
+  
+</svg>

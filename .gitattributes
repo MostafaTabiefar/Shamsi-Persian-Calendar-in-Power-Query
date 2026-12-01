@@ -1,0 +1,5 @@
+* text=auto
+*.pq text
+*.md text
+*.svg text
+*.png binary
