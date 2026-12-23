@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shamsi Power Query Calendar"
+  short_description: "Build a Jalali date table in Power Query"
+  default_prompt: "Use $shamsi-powerquery-calendar to configure a 1400\u20131407 date table with Thursday and Friday weekends and explain the relationship key."

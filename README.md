@@ -258,3 +258,9 @@ If this table saves you time, a ⭐ helps others find it.
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Use with AI agents
+
+Use the repository skill [$shamsi-powerquery-calendar](.agents/skills/shamsi-powerquery-calendar/SKILL.md) from this checkout with ChatGPT/Codex tools. For a chat without filesystem access, attach the selected instructions and task files instead.
+
+See [AI usage and an example request](docs/using-with-ai.md) for setup, scope and validation limits.
